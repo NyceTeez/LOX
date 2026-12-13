@@ -25,8 +25,7 @@ X = Y * Z<br>
 <br>
 $ = Variable that Counts $<br>
 <br>
-&#36;NyceTeez = Variable NyceTeez(&#36;)<br>
-<br>
 @SKYCANDY = Main Sun Core Project Online<br>
 <br>
 Expl.: $>./$NyceTeez./@SKYCANDY/><br>
+--> Gibt den Dollar der Maschine startet $NyceTeez und sendet die NyceTeez Dollar an die SKYCANDY.<br>
