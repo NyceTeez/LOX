@@ -9,6 +9,8 @@ X = Point[X]<br>
 Y = Way[Y]<br>
 Z = Time[Z]<br>
 <br>
+X = Y * Z<br>
+<br>
 *//-><br>
 <br>
 <[X]=|=[+]=|=[X]><br>
@@ -23,7 +25,7 @@ Z = Time[Z]<br>
 <br>
 $ = Variable that Counts $<br>
 <br>
-$NyceTeez = Variable NyceTeez($)<br>
+&#36;NyceTeez = Variable NyceTeez(&#36;)<br>
 <br>
 @SKYCANDY = Main Sun Core Project Online<br>
 <br>
