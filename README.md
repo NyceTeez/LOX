@@ -13,8 +13,11 @@ X = Y * Z<br>
 <br>
 *//-><br>
 <br>
+</[YAY]\><br>
 <[X]=|=[+]=|=[X]><br>
 <[YAY]>X<[YAY]><br>
+<\[YAY]/><br>
+<\Y/><br>
 <br>
 <[xXx]> = Dripple X Banner<br>
 <br>
